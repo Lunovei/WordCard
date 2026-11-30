@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1332" height="426" viewBox="0 0 1332 426" role="img" aria-labelledby="title desc">
   <title id="title">Download for macOS</title>
-  <desc id="desc">Black download badge with white border, icon and text.</desc>
-  <!-- Only colors used: pure black #000000, pure white #FFFFFF. -->
-  <rect x="8" y="8" width="1316" height="410" rx="97" fill="#000000" stroke="#FFFFFF" stroke-width="2.75"/>
+  <desc id="desc">Black download badge with subtle gray border, white icon and text.</desc>
+  <!-- Continuous rounded border formed by two concentric filled shapes. -->
+  <rect x="6.625" y="6.625" width="1318.75" height="412.75" rx="98.375" fill="#606060"/>
+  <rect x="12.625" y="12.625" width="1306.75" height="400.75" rx="92.375" fill="#000000"/>
   <!-- Crisp vector download symbol, unrelated to Apple's logo -->
   <path d="M 172 278 V 294 Q 172 323 202 323 H 347 Q 376 323 376 294 V 278" fill="none" stroke="#FFFFFF" stroke-width="28" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M 275 131 V 264" fill="none" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round"/>
