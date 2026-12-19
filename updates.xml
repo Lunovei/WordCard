@@ -3,18 +3,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>WordCard</title>
+        <sparkle:bundleIdentifier>com.lunovei.wordcard</sparkle:bundleIdentifier>
         <item>
-            <title>1.0.39</title>
-            <pubDate>Sat, 05 Dec 2026 11:50:16 +0300</pubDate>
+            <title>1.0.40</title>
+            <pubDate>Sat, 19 Dec 2026 13:32:00 +0300</pubDate>
             <link>https://github.com/Lunovei/WordCard/releases/latest</link>
-            <sparkle:version>49</sparkle:version>
-            <sparkle:shortVersionString>1.0.39</sparkle:shortVersionString>
+            <sparkle:version>50</sparkle:version>
+            <sparkle:shortVersionString>1.0.40</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/Lunovei/WordCard/releases/download/v1.0.39/WordCard.dmg" length="6422407" type="application/octet-stream" sparkle:edSignature="2oAtUpSL9OYLB/g2oeVnkmhrd0jtkHS33WNGVbr5ahL3sqxaiU5CEo5g4vGF5Rr6WOhXatAhwmVy8zXBfMglDg=="></enclosure>
+            <enclosure url="https://github.com/Lunovei/WordCard/releases/download/v1.0.40/WordCard.dmg" length="6465548" type="application/octet-stream" sparkle:edSignature="Bmt8s2S+1FkJiBkLt7g0ICPtewdK/emVPWl0D0QH5Jhn6G0fDZhv1Y++Zmy1yhoAi6EAsDUQrfBYTestRir3BQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: uNO7TsNt4CZ+I2ChR+ohUnJw2Y3UV6SW8Eya/a/HDOG89WXH1nwhFkihfwbOfV5O6FOfOlhwKz7my3R8EjxXBQ==
-length: 1194
+edSignature: fU3ldZXMGRWLIn4J5cDyzuylN02cYWNH4yioyoAaivnjzucaG3vlAaGpX1FVNw97hYgimiQVB1jlPqoGGrsaCQ==
+length: 1276
 -->
