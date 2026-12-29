@@ -5,17 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>WordCard</title>
         <sparkle:bundleIdentifier>com.lunovei.wordcard</sparkle:bundleIdentifier>
         <item>
-            <title>1.0.79</title>
-            <pubDate>Tue, 29 Dec 2026 22:59:00 +0300</pubDate>
+            <title>1.0.78</title>
+            <pubDate>Tue, 29 Dec 2026 18:53:24 +0300</pubDate>
             <link>https://github.com/Lunovei/WordCard/releases/latest</link>
-            <sparkle:version>89</sparkle:version>
-            <sparkle:shortVersionString>1.0.79</sparkle:shortVersionString>
+            <sparkle:version>88</sparkle:version>
+            <sparkle:shortVersionString>1.0.78</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/Lunovei/WordCard/releases/download/v1.0.79/WordCard.dmg" length="64852396" type="application/octet-stream" sparkle:edSignature="eO8Pg1QcUXV4Lhj3B0/WtDmjHr7RiUhGf3UJuGcfzl3LtN9SoJKAMh+BEWGxabqHjKfX2C3V3ffLlhhkzQ4NCQ=="></enclosure>
+            <enclosure url="https://github.com/Lunovei/WordCard/releases/download/v1.0.78/WordCard.dmg" length="64852110" type="application/octet-stream" sparkle:edSignature="L6swsphOd9y8QGetva11D0EdHs316RiQIWk/m15OmpA/nhn+p2iF+ni7juqt/KfjXWUjaLppESxDYtT26sU8BQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: M0ZPLjORenFbkc39ZAiBSgmLwCgV1A/7Jk+Fpe8MEj/0QnD9wD3Q7rgwBUc0uiAWrmnHQmU0uae+/PUh2bZSDQ==
+edSignature: pDptQfgpxi6+DmltpFVW39FduOARtz5NmucoNZ49ayL84IELzQLMp+4GauysZmge+OIUASFjq9hJFHml5jKqBA==
 length: 1277
 -->
