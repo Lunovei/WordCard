@@ -16,8 +16,8 @@
 <div align="center">
 
 <p>
-  <img src="assets/demo-light.webp" width="48%" alt="Light Demo">
-  <img src="assets/demo-dark.webp" width="48%" alt="Dark Demo">
+  <img src="assets/demo-card.webp" width="48%" alt="Light Demo">
+  <img src="assets/demo-dictionary.webp" width="48%" alt="Dark Demo">
 </p>
 
 ---
