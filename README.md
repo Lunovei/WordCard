@@ -20,6 +20,10 @@
   <img src="assets/demo-dictionary.webp" width="48%" alt="Dark Demo">
 </p>
 
+<p>
+  <img src="assets/demo-full-screen.webp" width="96%" alt="Full Screen Demo">
+</p>
+
 ---
 
 **Стоимость:** бесплатно на 100%.
